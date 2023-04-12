@@ -1,0 +1,9 @@
+## Punto 6 tp3
+Todo repositorio en GitHub.com viene con su wiki propia. Este puede o no ser creada por el usuario.
+Se puede usar la wiki de un repositorio para dejar informacion larga y ampliada sobre que puede hacer el proyecto subido en dicho repositorio. Aqui uno puede dejar informacion por ejemplo, sobre como usar tu proyecto, sus principios, como fue diseñado, entre otras cosas.
+El README.md usualmente se usa para dejar informacion rápida sobre que es lo que puede hacer el proyecto, mientras que en la wiki uno se puede explayar mas.
+
+## Punto 7 tp3
+La memoria estática es un tipo de memoria la cual se almacena al momento de compilar y ejecutar el programar. El tamaño de sus variables ya se saben al compilar. En cambio, la memoria dinámica es una memoria disponible que solamente se usa si el programa lo necesita. No se sabe el tamaño de sus variables de antemano, y al momento de la ejecucion recien se decide cuantos bytes se va a usar.
+La memoria estática se asgina en los llamados de funciones, su informacion se almacena de manera secuencial y el tamaño de sus variables se conoce al compilar. La memoria dinámica, en cambio, su asignacion puede ocurrir en cualquier momento, la informacion que almacena se almacena de manera aleatoria y el tamaño de sus variables puede ser desconocida. La memoria estática se puede acceder rápidamente, mientras que la dinámica es mas lenta, y mientras la memoria estática se libera automáticamente, la liberación de la dinámica tiene que ser tarea del programador.
+La memoria estática usualmente se usa cuando se conoce el tamaño de la variable, mientras que la dinámica se utiliza cuando no se sabe que tamaño pueden tener las variables como los arreglos.
